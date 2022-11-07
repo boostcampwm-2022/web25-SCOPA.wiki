@@ -2,8 +2,8 @@
 
 ## 얼리버드
 - 👫 [우리팀 소개](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EC%86%8C%EA%B0%9C)
-- 🫡 우리팀 규칙
-- ⛓️ 우리팀 컨벤션
+- 🫡 [우리팀 규칙](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- ⛓️ [우리팀 컨벤션](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 프로젝트
 - 📃 기획서
