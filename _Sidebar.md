@@ -1,7 +1,7 @@
 # [SCOPA](https://github.com/boostcampwm-2022/web25-SCOPA/wiki)
 
 ## 얼리버드
-- 👫 우리팀 소개
+- 👫 [우리팀 소개](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - 🫡 우리팀 규칙
 - ⛓️ 우리팀 컨벤션
 
