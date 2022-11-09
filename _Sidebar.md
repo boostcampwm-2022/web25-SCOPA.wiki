@@ -23,7 +23,7 @@
 - 6️⃣ [6주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 
 ## 멘토링
-- 1️⃣ 1주차
+- 1️⃣ [1주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 - 2️⃣ 2주차
 - 3️⃣ 3주차
 - 4️⃣ 4주차
