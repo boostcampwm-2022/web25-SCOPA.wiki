@@ -7,7 +7,7 @@
 
 ## 프로젝트
 - 📃 [기획서](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- 📂 Backlog
+- 📂 [Backlog](https://github.com/boostcampwm-2022/web25-SCOPA/projects?query=is%3Aopen)
 - 📪 API
 - 📊 ERD, 폴더구조
 - 🗓️ [회의록](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
