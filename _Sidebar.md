@@ -47,7 +47,7 @@
 - 6️⃣ 6주차
 
 ## 위클리 그룹 회고
-- 1️⃣ 1주차
+- 1️⃣ [1주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - 2️⃣ 2주차
 - 3️⃣ 3주차
 - 4️⃣ 4주차
