@@ -99,7 +99,7 @@ providers: [
     });
   });
 ```
-- 해당 테스트를 수행하면 통과하는 것을 볼 수 있다.
+- 해당 테스트를 수행하면 통과하는 것을 볼 수 있습니다.
 
 ![image](https://user-images.githubusercontent.com/63232876/203837017-afb6d9cf-08f8-46b9-9cb7-fe2c845d24d4.png)
 
