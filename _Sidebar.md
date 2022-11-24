@@ -55,7 +55,7 @@
 - 6️⃣ [6주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
 ## 스터디
-- [Nginx는 무엇인고?](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/nginx)
+- [Nginx는 무엇인고?](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NginX%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B3%A0%3F)
 - [NestJS에 unit test를 해보자!](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/Nest.js%EC%97%90%EC%84%9C-unit-test%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90!)
 
 ## 피어세션
