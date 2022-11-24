@@ -61,7 +61,7 @@ describe('UserService', () => {
 - UserRepository를 주입 받아 findAll()을 작성한 후 해당 테스트를 실행해보면 실패가 발생합니다. 그 이유는 UserService는 UserRepository를 주입 받아 사용하고 있는데, 주입을 해주지 않았기 때문입니다.
 - UserRepository 주입을 mock과 spy 두 가지 방식으로 테스트를 해봅시다.
 ## mock 방식
-- 먼저 사용할 주입할 repository 객체를 만듭니다.
+- 먼저 주입할 repository 객체를 만듭니다.
 ```typescript
 const mockUserRepository = {
   findAll: jest.fn(),
