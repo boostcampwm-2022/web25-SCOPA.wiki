@@ -58,9 +58,3 @@
 - [NginX는 무엇인고?](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NginX%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B3%A0%3F)
 - [NestJS에서 unit test를 해보자!](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NestJS%EC%97%90%EC%84%9C-unit-test%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90!)
 - [useMemo vs. useCallback vs. React.memo](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/useMemo-vs.-useCallback-vs.-React.memo)
-
-## 피어세션
-- 2️⃣ 2주차
-- 3️⃣ 3주차
-- 4️⃣ 4주차
-- 5️⃣ 5주차
