@@ -95,4 +95,4 @@ it('테스트', async () => {
   expect(foundUser._id).toEqual(user._id);
 });
 ```
-테스트는 실제 프로덕트 코드에서 User 를 생성하기 위해 필요한 데이터로 직접 userRepository.create() 를 이용해서 User 를 생성하고, 잘 생성됐는지 `userService.findOne()` 함수로 찾은 User 와 동일한 지를 확인하는 테스트 입니다.
+테스트는 실제 프로덕트 코드에서 User 를 생성하기 위해 필요한 데이터로 직접 `userRepository.create()` 를 이용해서 User 를 생성하고, 잘 생성됐는지 `userService.findOne()` 함수로 찾은 User 와 동일한 지를 확인하는 테스트 입니다.
