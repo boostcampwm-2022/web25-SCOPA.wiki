@@ -22,9 +22,9 @@ export class UserService {
 - 이럴 때 사용할 수 있는 것이 바로 mocking입니다. 즉 가짜 userRepository를 주입해줘서 사용한다는 뜻입니다.
 
 # Spy
-- mock은 가짜 객체를 주입하는 방식이라면 spy는 진짜 객체를 주입하는 방식입니다.
-- 대신 내부의 일부를 임의로 테스트하는 방식입니다.
-- mock과 spy의 차이는 간단히 말하자면 객체 자체를 가짜로 만드느냐, 객체 내부를 가짜로 만드느냐의 차이입니다.
+- 어떤 함수의 동작을 감시할 때 사용합니다.
+- mocking된 함수, 진짜 함수 모두에 spy를 적용할 수 있습니다.
+- spy를 통해 인자값, 반환값 등을 테스트할 수 있습니다.
 
 # 적용해보기
 `nest g res user`라는 명령어를 실행하면 아래와 같은 user.service.spec.ts라는 파일이 생성됩니다.
@@ -159,3 +159,32 @@ describe('UserService', () => {
 
 ```
 ## spy 방식
+- 기존 코드에 spy를 추가해보겠습니다.
+```typescript
+  it('spy를 적용한 mock repository', () => {
+    const users = [userStub];
+
+    const spy = jest.spyOn(service, 'findAll');
+
+    mockUserRepository.findAll.mockResolvedValue(users); // 비동기로 전체 유저 조회
+    service.findAll().then((result) => {
+      expect(result).toEqual(users);
+    });
+  });
+```
+- 이제 spy를 통해 findAll 함수를 감시할 수 있습니다.
+- spy의 값을 테스트해보겠습니다.
+```typecsript
+  it('spy를 적용한 mock repository', () => {
+    const users = [userStub];
+
+    const spy = jest.spyOn(service, 'findAll');
+
+    mockUserRepository.findAll.mockResolvedValue(users); // 비동기로 전체 유저 조회
+    service.findAll().then((result) => {
+      expect(result).toEqual(users);
+      expect(spy).toBeCalledTimes(1); // 함수는 1번 호출
+      expect(spy).toBeCalledWith(); // 빈 값이 전달
+    });
+```
+- 해당 함수를 테스트하면 통과하는 것을 볼 수 있습니다.
