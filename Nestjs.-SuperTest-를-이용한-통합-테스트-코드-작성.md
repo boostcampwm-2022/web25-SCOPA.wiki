@@ -17,12 +17,39 @@ npm i -D supertest @types/supertest
 예시를 통해 사용 방법을 알아보기에 앞서서, 참고 사항을 말씀드리겠습니다.
 - 기본적으로 SuperTest + Jest 방식으로 코드를 작성했습니다. 기본적인 Jest 를 이용하기 위한 틀에 SuperTest 의 기능을 추가했다고 생각하시면 될 것 같습니다.
 - 예시에서 통합 테스트하고자 하는 내용은 저희 프로젝트의 Like 모듈(controller + service + repository)입니다.
-- 기본적으로 저희 프로젝트는 MongoDB 를 사용하고 있기 때문에, Repository Layer 의 동작까지 확인하기 위해서는 
+- 기본적으로 저희 프로젝트는 MongoDB 를 사용하고 있기 때문에, Repository Layer 의 동작까지 확인하기 위해서는 `mongodb-memory-server` 패키지가 필요합니다. 해당 패키지를 사용하는 방법은 [다음 글](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/mongodb-memory-server-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-mongoDB-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A0%9C%EA%B1%B0)을 참고하시면 좋을 것 같습니다.
 
+```tsx
+import * as request from 'supertest';
+import { Test } from '@nestjs/testing';
+import { INestApplication } from '@nestjs/common';
 
+describe('Like 모듈 통합 테스트', () => {
+  let app: INestApplication;
+
+  beforeAll(async () => {
+    const module = await Test.createTestingModule({
+      imports: [LikeModule],
+    })
+
+    app = module.createNestApplication();
+    await app.init();
+  });
+
+  afterAll(async () => {
+    await app.close();
+  });
+
+  it('GET /api/like/:id', () => {
+    return request(app.getHttpServer()).get('/api/like/1').expect(200);
+  });
+}
+```
+위 코드가 SuperTest 를 이용하기 위한 가장 기본적인 틀 입니다.
 
 
 ```tsx
+// 전체 코드
 import * as request from 'supertest';
 import { Test } from '@nestjs/testing';
 import { INestApplication } from '@nestjs/common';
