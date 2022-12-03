@@ -13,6 +13,7 @@
 - 🗓️ [회의록](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 개발일지
+- [테스트 코드 작성을 통한 협업](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1%EC%9D%84-%ED%86%B5%ED%95%9C-%ED%98%91%EC%97%85)
 
 ## 스프린트 계획
 - 1️⃣ [1주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
