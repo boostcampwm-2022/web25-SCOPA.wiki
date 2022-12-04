@@ -3,7 +3,7 @@ React 함수 컴포넌트 내부에서 사용하는 함수들의 경우, 재사�
 memoization이라는 기능 자체 그리고 종속성의 존재가 어떠한 영향을 주는지 모른 채, 이대로 사용하는 것이 옳은 것인가에 대한 의문이 들었습니다.
 
 ## Memoization 기능은 공짜가 아니다!
-[React Memoization에 대한 학습정리(블로그에 작성)](https://welcome-to-my-it-world.tistory.com/13) <br>
+(참고자료)[React Memoization에 대한 학습정리(블로그에 작성)](https://welcome-to-my-it-world.tistory.com/13) <br>
 React에서 활용할 수 있는 Memoization 기능들에 대한 학습을 토대로 Memoization 기능을 활용한 성급한 최적화 시도가 오히려 성능을 저하시킬 수 있다는 것을 확인할 수 있었습니다. 
 React의 useCallback Hook 경우, 함수를 재정의해야 하는지 여부를 결정하기 위해 다시 렌더링할 때마다 종속성 배열의 종속성을 비교해야 합니다. 이 계산은 오히려 단순히 함수를 재정의하는 것보다 비용이 클 수 있습니다.
 이에, 우리는 이러한 Memoization 기능에 대해 능동적으로 접근하는 것 보다는 성능 문제를 도출한 후에 이를 개선하기 위한 대응책으로 활용하는 등, 분명히 필요할 때 근거를 가지고 사용하는 것이 옳다는 결론을 내릴 수 있었습니다.
