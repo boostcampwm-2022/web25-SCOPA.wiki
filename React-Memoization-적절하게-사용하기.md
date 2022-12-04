@@ -83,7 +83,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 ```
 ### Refactoring 과정 
 #### useCallback 남용 리팩토링
-- useCallback을 모두 지운 후, useCallback이 필요하거나 useCallback을 적용해도 비용이 크지 않으리라 생각되는 함수에만 적용하고자 하였음
+- useCallback이 필요하거나 useCallback을 적용해도 비용이 크지 않으리라 생각되는 함수에만 적용하고자 했습니다.
 ```tsx
 // 사용자의 입력값 변화마다 호출되므로 useCallback으로 최적화
   const handleOnChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
@@ -101,7 +101,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 
 // ...중략...
 ```
-- 자주 사용되지만, 함수 컴포넌트 내의 상태관리에 관여하지 않고 주요 비즈니스 로직이라 판단되지 않는 함수는 별도 utils 파일에 분리 후 import해서 사용
+- 기존에 useCallback으로 감싸져있던 내부 함수들 중에 자주 사용되지만 함수 컴포넌트 내의 상태관리에 관여하지 않고 주요 비즈니스 로직이라 판단되지 않는 함수는 별도 utils 파일에 분리 후 import해서 사용
 ```
 ```tsx
 // 기존 id 유효성 검사를 별도 util파일로 분리
