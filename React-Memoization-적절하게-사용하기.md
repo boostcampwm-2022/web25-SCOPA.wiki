@@ -23,10 +23,7 @@ import { css } from '@emotion/react';
 import { API, RESULT } from 'utils/constants';
 
 import {
-  idValidationStyle,
-  registerPageIdButtonStyle,
-  registerPageInputStyle,
-  registerPageInputWrapperStyle,
+  // ...중략...
 } from './styles';
 
 export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) => {
@@ -44,23 +41,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
   const sendIdToServer = useCallback(() => {
     fetch(`${process.env.REACT_APP_FETCH_URL}${API.VALIDATE}?${new URLSearchParams({ id: idDraft })}`)
       .then((res) => res.json())
-      .then((res) => {
-        if (res.code === 10000) {
-          setId(idDraft);
-          setIdDuplicationCheckResult('유효한 아이디 입니다.');
-          return;
-        }
-        if (res.code === 20001) {
-          setIdWarning('유효하지 않은 Id 형식입니다.');
-          return;
-        }
-        if (res.code === 20002) {
-          setIdWarning('중복되는 Id 입니다.');
-        }
-      })
-      .catch(() => {
-        setIdWarning('중복검사에 실패했습니다.');
-      });
+      // ...중략...
   }, [idDraft]);
 
   // 클라이언트측 id 유효성 검사
@@ -114,21 +95,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
   return (
     <div>
       <div css={registerPageInputWrapperStyle}>
-        <input
-          css={css(registerPageInputStyle, { width: 300 })}
-          placeholder='아이디'
-          value={idDraft}
-          onChange={handleOnChange}
-        />
-        <button type='button' css={registerPageIdButtonStyle} onClick={handleClick}>
-          <span>중복확인</span>
-        </button>
-      </div>
-      {isAllValid() !== RESULT.NULL && (
-        <span css={idValidationStyle(isAllValid())}>
-          {isAllValid() === RESULT.FAIL ? idWarning : idDuplicationCheckResult}
-        </span>
-      )}
+        // ...중략...
     </div>
   );
 };
@@ -202,25 +169,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
     // 아이디값 서버측 유효성 검사
     checkIdServerValidation(idDraft)
       .then((res) => res.json())
-      // code 10000 : 유효한ID, 10001 : 유효하지않음, 10002: 중복됨
-      .then((res) => {
-        if (res.code === 10000) {
-          setId(idDraft);
-          setValidationType(VALIDATION_RESULT.SUCCESS);
-          return;
-        }
-        if (res.code === 20001) {
-          setValidationType(VALIDATION_RESULT.WRONG_STR);
-          return;
-        }
-        if (res.code === 20002) {
-          setValidationType(VALIDATION_RESULT.DUPLICATED);
-        }
-      })
-      .catch(() => {
-        setValidationType(VALIDATION_RESULT.NULL);
-        alert('잠시 후 다시 시도해주세요.');
-      });
+      // ...중략...
   };
 
   // 사용자가 id값을 입력할때마다 유효성 검사 결과를 알려주어 UX 향상
