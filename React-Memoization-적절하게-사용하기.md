@@ -136,7 +136,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 ### Refactoring 과정 
 #### useCallback 남용 리팩토링
 - useCallback을 모두 지운 후, useCallback이 필요하거나 useCallback을 적용해도 비용이 크지 않으리라 생각되는 함수에만 적용하고자 하였음
-```
+```tsx
 // 사용자의 입력값 변화마다 호출되므로 useCallback으로 최적화
   const handleOnChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
     setIdDraft(e.target.value);
@@ -170,7 +170,7 @@ const [validationType, setValidationType] = useState<number>(VALIDATION_RESULT.N
 
 
 ### After
-```
+```tsx
 /** @jsxImportSource @emotion/react */
 
 import React, { Dispatch, SetStateAction, useCallback, useEffect, useState } from 'react';
