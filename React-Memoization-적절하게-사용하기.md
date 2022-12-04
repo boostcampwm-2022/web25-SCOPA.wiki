@@ -11,7 +11,7 @@
 
 ## Refactoring
 ### (예) 회원가입화면 ID 입력 컴포넌트
-![image](https://user-images.githubusercontent.com/58356151/205470687-09ce244e-b55e-4560-8045-615edc7d429f.png)
+![image](https://user-images.githubusercontent.com/58356151/205483075-ba398e03-b5f8-4fed-aecb-7d2b12dbba81.png)
 
 ### Before
 ```tsx
