@@ -9,6 +9,60 @@
 
 ## 최종 해결방법?
 가장 간단하게 해결할 수 있는 방법을 고민해보았습니다. 저희 메인화면에서 한 행에 표현될 수 있는 프로필박스 개수의 경우는 3개, 2개, 1개 이렇게 3가지가 있고 문제가 되는 경우는 2개인 경우입니다. 이에, 2개가 나오는 경우의 브라우저 사이즈를 측정하였고 window.addEventListener의 'resize'이벤트를 통해 한 행에 2개씩 표현이 되는 경우에는 빈 프로필 박스를 임의로 추가해줌으로써 간단히 추가적인 미관상 문제를 해결할 수 있었습니다. 
+```
+/** @jsxImportSource @emotion/react */
+
+import { useCallback, useEffect, useRef, useState } from 'react';
+
+import Profile from './Profile';
+import { singleProfileData } from './types';
+
+import { emptyProfileBoxStyle, profileListStyle } from './styles';
+import { COMMON_SIZE } from 'styles/sizes';
+
+interface Props {
+  profileData: Array<singleProfileData>;
+}
+
+const ProfileList = ({ profileData }: Props) => {
+  const profileListRef = useRef<HTMLDivElement>(null);
+  const [isOdd, setIsOdd] = useState<boolean>(false);
+  const [isBlankNeeded, setIsBlankNeeded] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (profileData.length % 2 !== 0) setIsOdd(true);
+    else setIsOdd(false);
+  }, []);
+
+  const isWidthDouble = useCallback((targetWidth: number) => {
+    return COMMON_SIZE.PROFILELIST_SINGLE_WIDTH < targetWidth && targetWidth < COMMON_SIZE.PROFILELIST_TRIPLE_WIDTH;
+  }, []);
+
+  const decideBlank = useCallback(() => {
+    if (!profileListRef.current) return;
+    if (isWidthDouble(profileListRef.current.clientWidth)) setIsBlankNeeded(true);
+    else setIsBlankNeeded(false);
+  }, [profileListRef.current]);
+
+  useEffect(() => {
+    window.addEventListener('resize', decideBlank);
+    return () => {
+      window.removeEventListener('resize', decideBlank);
+    };
+  }, []);
+
+  return (
+    <div css={profileListStyle} ref={profileListRef}>
+      {profileData.map((data) => (
+        <Profile key={`profile-${data.id}`} singleData={data} />
+      ))}
+      {isOdd && isBlankNeeded && <div css={emptyProfileBoxStyle} />}
+    </div>
+  );
+};
+
+export default ProfileList;
+```
 
 ## 남아있는 과제
 차후 사용자의 다양한 환경을 고려한 진정한 반응형 서비스를 제공하기 위해, 다양한 디바이스(모바일, 패드/탭 등)에 대한 반응형 레이아웃을 적용할 예정입니다.
