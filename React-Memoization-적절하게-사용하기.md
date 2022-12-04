@@ -167,5 +167,29 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
   );
 };
 ```
+## 이번 리팩토링은 성능에 유의미한 영향이 있었을까?
+### 테스팅 동작
+[테스트 동작 영상](https://user-images.githubusercontent.com/58356151/205482287-91e2d978-a5a7-41f3-9f47-78e9bc8e0841.mp4)
+### Before
+1. 라이트하우스 결과
+![image](https://user-images.githubusercontent.com/58356151/205482114-578127c8-3bf8-4e43-b196-1ed7016b7370.png)
+2. (주요 리팩토링 대상) IdInput 컴포넌트 검사 결과
+- 성능
+![image](https://user-images.githubusercontent.com/58356151/205482155-7dbbfb16-cbb9-42d8-a7d3-25e13fb4da38.png)
+- Profiler
+![image](https://user-images.githubusercontent.com/58356151/205482177-b2e54cc8-ed09-44de-a56c-969f5ed8d997.png)
+### After
+1. 라이트하우스 결과
+![image](https://user-images.githubusercontent.com/58356151/205482208-87a1a57b-4070-45d2-9737-267aa00ec3b5.png)
+2. (주요 리팩토링 대상) IdInput 컴포넌트 검사 결과
+- 성능
+![image](https://user-images.githubusercontent.com/58356151/205482242-a341ca7b-e3f8-4b38-9aa5-4be5544c23fc.png)
+- Profiler
+![image](https://user-images.githubusercontent.com/58356151/205482227-9eb9bbc3-60f4-4255-aec9-7316edda879b.png)
+### 결과에 대한 분석
+- 비교결과, useCallback을 사용하지 않더라도 성능에 큰 영향이 없었습니다.
+- 오히려, 리팩토링 과정에서 내부에서 useState로 관리하는 상태값을 줄인 덕분에 오히려 랜더링이 감소하였고 속도도 빨라졌습니다.
+- 이를 통해, useCallback의 사용을 줄이고 내부에서 관리되는 상태값을 줄인 리팩토링은 성능향상에 유의미한 결과를 주었음을 확인할 수 있었습니다.
+
 ## 앞으로 남은 과제
-- 성능분석을 진행한 후에, 분석 결과를 바탕으로 React Memoization(useMemo, useCallback, React.memo 등) 기능이 필요한 지에 대한 근거를 먼저 검토하고 필요한 경우에 적재적소에 활용하여 성능을 향상시킬 수 있도록 하고자 합니다.
+- 다른 페이지들도 성능분석을 진행한 후에, 분석 결과를 바탕으로 React Memoization(useMemo, useCallback, React.memo 등) 기능이 필요한 지에 대한 근거를 먼저 검토하고 필요한 경우에 적재적소에 활용하여 성능을 향상시킬 수 있도록 하고자 합니다.
