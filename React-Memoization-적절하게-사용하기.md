@@ -101,17 +101,17 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 
 // ...중략...
 ```
-- 기존에 useCallback으로 감싸져있던 내부 함수들 중에 자주 사용되지만 함수 컴포넌트 내의 상태관리에 관여하지 않고 주요 비즈니스 로직이라 판단되지 않는 함수는 별도 utils 파일에 분리 후 import해서 사용
+- 기존에 useCallback으로 감싸져있던 내부 함수들 중에 자주 사용되지만 함수 컴포넌트 내의 상태관리에 관여하지 않고 주요 비즈니스 로직이라 판단되지 않는 함수는 별도 utils 파일에 분리 후 import해서 사용했습니다.
 ```tsx
 // 기존 id 유효성 검사를 별도 util파일로 분리
 import { isValidId, isValidIdLength, isValidIdStr } from './util';
 ```
 #### 기타 추가 Refactoring 사항
-- 비즈니스 로직을 파악하기 쉽도록 fetch기능은 service.ts라는 별도 services 파일로 분리
+- 비즈니스 로직을 파악하기 쉽도록 fetch기능은 service.ts라는 별도 services 파일로 분리했습니다.
 ```tsx
 import { checkIdServerValidation } from './service';
 ```
-- id 유효성에 대해 여러개로 나뉘어져 있던 상태 기능을 하나의 상태로만 관리할 수 있도록 통합하고 상태코드와 상태안내문은 상수화하여, 코드 안정성을 높임
+- id 유효성에 대해 여러개로 나뉘어져 있던 상태 기능을 하나의 상태로만 관리할 수 있도록 통합하고 상태코드와 상태안내문은 상수화하여, 코드 안정성을 높였습니다.
 ```tsx
 const [validationType, setValidationType] = useState<number>(VALIDATION_RESULT.NULL);
 ```
