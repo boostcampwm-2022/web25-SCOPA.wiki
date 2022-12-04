@@ -15,6 +15,7 @@
 ## 개발일지
 - [테스트 코드 작성을 통한 협업](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1%EC%9D%84-%ED%86%B5%ED%95%9C-%ED%98%91%EC%97%85)
 - [로그인 유지 & 각 페이지별 접근 권한에 따른 리디렉션](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9C%A0%EC%A7%80-&-%EA%B0%81-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%A6%AC%EB%94%94%EB%A0%89%EC%85%98)
+- [React Memoization 적절하게 사용하기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/React-Memoization-%EC%A0%81%EC%A0%88%ED%95%98%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 ## 스프린트 계획
 - 1️⃣ [1주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
