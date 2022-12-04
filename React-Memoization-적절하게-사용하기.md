@@ -14,7 +14,7 @@ React의 useCallback Hook 경우, 함수를 재정의해야 하는지 여부를 
 ![image](https://user-images.githubusercontent.com/58356151/205470687-09ce244e-b55e-4560-8045-615edc7d429f.png)
 
 ### Before
-```
+```tsx
 /** @jsxImportSource @emotion/react */
 
 import React, { Dispatch, SetStateAction, useCallback, useEffect, useState } from 'react';
