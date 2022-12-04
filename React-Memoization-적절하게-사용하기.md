@@ -62,11 +62,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 
   // id값이 유효하면 서버로 보내주기
   const handleClick = useCallback(() => {
-    if (!isValidId()) {
-      setIdWarning('4글자 이상, 15글자 이하의 알파벳과 숫자로 작성바랍니다.');
-      return;
-    }
-    sendIdToServer();
+    // ...중략...
   }, [idDraft]);
 
   // 사용자가 id값을 입력할때마다 검사
@@ -75,9 +71,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
   }, [idDraft]);
 
   const isAllValid = useCallback(() => {
-    if (idWarning.length > 0) return RESULT.FAIL;
-    if (idDuplicationCheckResult.length > 0) return RESULT.SUCCESS;
-    return RESULT.NULL;
+    // ...중략...
   }, [idWarning, idDuplicationCheckResult]);
 
   return (
