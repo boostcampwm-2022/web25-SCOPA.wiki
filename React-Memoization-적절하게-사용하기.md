@@ -47,20 +47,17 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
   // 클라이언트측 id 유효성 검사
   // 아이디 요소 확인
   const isValidIdStr = useCallback((id: string) => {
-    const regexEngNum = /^[a-zA-Z0-9]*$/;
-    return regexEngNum.test(id);
+    // ...중략...
   }, []);
 
   // 아이디 길이 확인
   const isValidIdLength = useCallback((id: string) => {
-    if (id.length == 0) return true;
-    return id.length >= 4 && id.length <= 15;
+    // ...중략...
   }, []);
 
   // 아이디 유효성 검사
   const isValidId = useCallback(() => {
-    if (!isValidIdLength(idDraft)) return false;
-    return isValidIdStr(idDraft);
+    // ...중략...
   }, [idDraft]);
 
   // id값이 유효하면 서버로 보내주기
@@ -74,16 +71,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 
   // 사용자가 id값을 입력할때마다 검사
   useEffect(() => {
-    setIdDuplicationCheckResult('');
-    if (!isValidIdStr(idDraft)) {
-      setIdWarning('알파벳과 숫자로만 이루어져야 합니다.');
-      return;
-    }
-    if (!isValidIdLength(idDraft)) {
-      setIdWarning('4글자 이상 15글자 이하만 가능합니다.');
-      return;
-    }
-    setIdWarning('');
+    // ...중략...
   }, [idDraft]);
 
   const isAllValid = useCallback(() => {
@@ -118,7 +106,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
     // 아이디값 서버측 유효성 검사
     checkIdServerValidation(idDraft)
 
-...(중략)...
+// ...중략...
 ```
 - 자주 사용되지만, 함수 컴포넌트 내의 상태관리에 관여하지 않고 주요 비즈니스 로직이라 판단되지 않는 함수는 별도 utils 파일에 분리 후 import해서 사용
 ```
@@ -174,16 +162,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 
   // 사용자가 id값을 입력할때마다 유효성 검사 결과를 알려주어 UX 향상
   useEffect(() => {
-    setValidationType(VALIDATION_RESULT.NULL);
-    if (!isValidIdStr(idDraft)) {
-      setValidationType(VALIDATION_RESULT.WRONG_STR);
-      return;
-    }
-    if (!isValidIdLength(idDraft)) {
-      setValidationType(VALIDATION_RESULT.WRONG_LENGTH);
-      return;
-    }
-    setValidationType(VALIDATION_RESULT.NULL);
+    // ...중략...
   }, [idDraft]);
 
   return (
