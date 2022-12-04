@@ -102,7 +102,6 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 // ...중략...
 ```
 - 기존에 useCallback으로 감싸져있던 내부 함수들 중에 자주 사용되지만 함수 컴포넌트 내의 상태관리에 관여하지 않고 주요 비즈니스 로직이라 판단되지 않는 함수는 별도 utils 파일에 분리 후 import해서 사용
-```
 ```tsx
 // 기존 id 유효성 검사를 별도 util파일로 분리
 import { isValidId, isValidIdLength, isValidIdStr } from './util';
@@ -187,7 +186,7 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 - Profiler
 ![image](https://user-images.githubusercontent.com/58356151/205482227-9eb9bbc3-60f4-4255-aec9-7316edda879b.png)
 ### 결과에 대한 분석
-- 비교결과, useCallback을 사용하지 않더라도 성능에 큰 영향이 없었습니다.
+- 비교결과, 라이트하우스 결과에서 보듯이 useCallback을 사용하지 않더라도 전반적인 성능에 큰 영향이 없었습니다.
 - 오히려, 리팩토링 과정에서 추가적으로 내부에서 useState로 관리하는 상태값을 줄인 덕분에 오히려 랜더링 횟수가 감소하였고 속도도 빨라졌습니다.
 - 이를 통해, useCallback의 사용을 줄이고 내부에서 관리되는 상태값을 줄인 리팩토링은 성능향상에 유의미한 결과를 주었음을 확인할 수 있었습니다.
 
