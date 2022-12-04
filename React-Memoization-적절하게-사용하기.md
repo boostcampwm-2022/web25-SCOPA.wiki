@@ -161,12 +161,10 @@ import { isValidId, isValidIdLength, isValidIdStr } from './util';
 ```
 #### 기타 추가 Refactoring 사항
 - 비즈니스 로직을 파악하기 쉽도록 fetch기능은 service.ts라는 별도 services 파일로 분리
-```
 ```tsx
 import { checkIdServerValidation } from './service';
 ```
 - id 유효성에 대해 여러개로 나뉘어져 있던 상태 기능을 하나의 상태로만 관리할 수 있도록 통합하고 상태코드와 상태안내문은 상수화하여, 코드 안정성을 높임
-```
 ```tsx
 const [validationType, setValidationType] = useState<number>(VALIDATION_RESULT.NULL);
 ```
