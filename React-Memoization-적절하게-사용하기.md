@@ -252,4 +252,4 @@ export const IdInput = ({ setId }: { setId: Dispatch<SetStateAction<string>> }) 
 };
 ```
 ## 앞으로 남은 과제
-- 성능분석을 진행한 후에, 분석 결과에 따라 React Memoization(useMemo, useCallback, React.memo 등) 기능이 필요한 경우 적재적소에 활용하여 성능을 향상시킬 수 있도록 하고자 합니다.
+- 성능분석을 진행한 후에, 분석 결과를 바탕으로 React Memoization(useMemo, useCallback, React.memo 등) 기능이 필요한 지에 대한 근거를 먼저 검토하고 필요한 경우에 적재적소에 활용하여 성능을 향상시킬 수 있도록 하고자 합니다.
