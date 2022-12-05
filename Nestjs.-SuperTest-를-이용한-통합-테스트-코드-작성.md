@@ -3,15 +3,15 @@
 그 중에서 SuperTest 라이브러리를 이용한 통합 테스트 방법에 대해서 알아보고자 합니다.
 
 # 왜 SuperTest 인가?
-SuperTest 는 내부적으로 nestjs 또는 express 서버를 구동시켜서 가상의 요청을 보낸 뒤 결과를 검증할 수 있습니다.
+SuperTest 는 내부적으로 NestJS 또는 express 서버를 구동시켜서 가상의 요청을 보낸 뒤 결과를 검증할 수 있습니다.
 
-SuperTest 라이브러리를 사용하는 가장 큰 이유는 Nest.js 로 프로젝트를 구성했을 때, 기본적으로 제공하는 라이브러리이면서 공식 문서의 (Testing 파트)[https://docs.nestjs.com/fundamentals/testing#end-to-end-testing]에서 Http 요청을 포함한 테스트를 진행할 때 사용하는 방법을 이야기하고 있습니다.
+SuperTest 라이브러리를 사용하는 가장 큰 이유는 NestJS 로 프로젝트를 구성했을 때, 기본적으로 제공하는 라이브러리이면서 공식 문서의 (Testing 파트)[https://docs.nestjs.com/fundamentals/testing#end-to-end-testing]에서 Http 요청을 포함한 테스트를 진행할 때 사용하는 방법을 이야기하고 있습니다.
 
 # 설치
 ```shell
 npm i -D supertest @types/supertest
 ```
-설치하기 위한 명렁어지만, nestjs 로 프로젝트를 구성하면 기본적으로 설치되어있습니다.
+설치하기 위한 명렁어지만, NestJS 로 프로젝트를 구성하면 기본적으로 설치되어있습니다.
 
 # SuperTest 사용 예시
 예시를 통해 사용 방법을 알아보기에 앞서서, 참고 사항을 말씀드리겠습니다.
@@ -51,7 +51,7 @@ describe('Like 모듈 통합 테스트', () => {
 
 SuperTest 는 위에서 말한 것처럼 내부적으로 테스트를 위한 서버를 구동시켜서, 가상의 요청을 보냄으로써 올바른 응답이 오는 지를 테스트하는 라이브러리입니다.
 
-따라서 위 코드를 보면 Nest.js 서버를 동작시키기 위해서 `app.module.ts`에 있는 `AppModule`을 이용해서 `main.ts`에서 `app`을 설정해서 서버를 구동하는 로직과 굉장히 흡사한 것을 알 수 있습니다.
+따라서 위 코드를 보면 NestJS 서버를 동작시키기 위해서 `app.module.ts`에 있는 `AppModule`을 이용해서 `main.ts`에서 `app`을 설정해서 서버를 구동하는 로직과 굉장히 흡사한 것을 알 수 있습니다.
 
 순서대로 설명하면 다음과 같습니다.
 - `Test.createTestingModule().compile()`은 테스트 하고자 하는 `LikeModule`을 import 받아서 테스트용 module 을 만듭니다.
@@ -83,9 +83,9 @@ export class LikeModule {}
 })
 export class UserModule {}
 ```
-즉, `LikeModule`을 테스트하기 위해서는 `LikeModel`과 `UserModel`의 의존성을 해결해야합니다.
+즉, `LikeModule`을 테스트하기 위해서는 `LikeModel`과 `UserModel`의 의존성을 해결해야 합니다.
 
-그것을 해결하는 방법은 다음과 같습니다. [Nest.js 공식문서](https://docs.nestjs.com/fundamentals/testing#end-to-end-testing)에 따르면, 의존성을 제공하기 위해서 `overrideProvider()`와 `useValue()` 메소드를 활용합니다. 해당 메소드가 Jest 를 이용한 단위 테스트에서 `providers` 에 역할을 대신한다고 생각됩니다.
+그것을 해결하는 방법은 다음과 같습니다. [NestJS 공식문서](https://docs.nestjs.com/fundamentals/testing#end-to-end-testing)에 따르면, 의존성을 제공하기 위해서 `overrideProvider()`와 `useValue()` 메소드를 활용합니다. 해당 메소드가 Jest 를 이용한 단위 테스트에서 `providers` 에 역할을 대신한다고 생각됩니다.
 
 ```tsx
 // like.integration.spec.ts
@@ -125,5 +125,5 @@ export class UserModule {}
 해당 코드를 통해 api 요청 전에 미리 세션에 원하는 값을 넣어서 정상적인 테스트를 수행할 수 있었습니다.
 
 # Reference
-- [Nest.js 공식 문서 Testing 파트](https://docs.nestjs.com/fundamentals/testing)
+- [NestJS 공식 문서 Testing 파트](https://docs.nestjs.com/fundamentals/testing)
 - [Supertest 사용법(통합 API 테스트)](https://inpa.tistory.com/entry/JEST-%F0%9F%93%9A-supertest-api-%EC%9A%94%EC%B2%AD%ED%85%8C%EC%8A%A4%ED%8A%B8)
