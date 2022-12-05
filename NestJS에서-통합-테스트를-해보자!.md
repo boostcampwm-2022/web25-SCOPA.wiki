@@ -5,7 +5,7 @@
 # 왜 SuperTest 인가?
 SuperTest 는 내부적으로 NestJS 또는 express 서버를 구동시켜서 가상의 요청을 보낸 뒤 결과를 검증할 수 있습니다.
 
-SuperTest 라이브러리를 사용하는 가장 큰 이유는 NestJS 로 프로젝트를 구성했을 때, 기본적으로 제공하는 라이브러리이면서 공식 문서의 (Testing 파트)[https://docs.nestjs.com/fundamentals/testing#end-to-end-testing]에서 Http 요청을 포함한 테스트를 진행할 때 사용하는 방법을 이야기하고 있습니다.
+SuperTest 라이브러리를 사용하는 가장 큰 이유는 NestJS 로 프로젝트를 구성했을 때, 기본적으로 제공하는 라이브러리이면서 공식 문서의 [Testing 파트](https://docs.nestjs.com/fundamentals/testing#end-to-end-testing)에서 Http 요청을 포함한 테스트를 진행할 때 사용하는 방법을 이야기하고 있습니다.
 
 # 설치
 ```shell
@@ -17,7 +17,7 @@ npm i -D supertest @types/supertest
 예시를 통해 사용 방법을 알아보기에 앞서서, 참고 사항을 말씀드리겠습니다.
 - 기본적으로 SuperTest + Jest 방식으로 코드를 작성했습니다. 기본적인 Jest 를 이용하기 위한 틀에 SuperTest 의 기능을 추가했다고 생각하시면 될 것 같습니다.
 - 예시에서 통합 테스트하고자 하는 내용은 저희 프로젝트의 Like 모듈(controller + service + repository)입니다.
-- 기본적으로 저희 프로젝트는 MongoDB 를 사용하고 있기 때문에, Repository Layer 의 동작까지 확인하기 위해서는 `mongodb-memory-server`패키지가 필요합니다. 해당 패키지를 사용하는 방법은 [다음 글](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/mongodb-memory-server-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-mongoDB-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A0%9C%EA%B1%B0)을 참고하시면 좋을 것 같습니다.
+- DB와 연동하여 통합 테스트를 하기 위해서는 실제 DB를 사용할 수는 없었습니다. 저희 프로젝트는 MongoDB 를 사용하고 있기 때문에, Repository Layer 의 동작까지 확인하기 위해서는 `mongodb-memory-server`패키지로 in-memory-db를 활용했습니다. 해당 패키지를 사용하는 방법은 [다음 글](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/mongodb-memory-server-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-mongoDB-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A0%9C%EA%B1%B0)을 참고하시면 좋을 것 같습니다.
 
 ```tsx
 // like.integration.spec.ts
