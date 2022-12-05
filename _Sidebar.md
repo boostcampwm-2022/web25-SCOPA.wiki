@@ -14,6 +14,8 @@
 
 ## 개발일지
 - [테스트 코드 작성을 통한 협업](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1%EC%9D%84-%ED%86%B5%ED%95%9C-%ED%98%91%EC%97%85)
+- [NestJS에서 단위 테스트를 해보자!](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NestJS%EC%97%90%EC%84%9C-unit-test%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90!)
+- [NestJS에서 통합 테스트 해보자!](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/Nestjs.-SuperTest-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1)
 - [로그인 유지](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9C%A0%EC%A7%80)
 - [시맨틱한 HTML 태그로 페이지 구성하기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EC%8B%9C%EB%A7%A8%ED%8B%B1%ED%95%9C-HTML-%ED%83%9C%EA%B7%B8%EB%A1%9C-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 - [각 페이지별 접근 권한에 따른 리디렉션 적용](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EA%B0%81-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%A6%AC%EB%94%94%EB%A0%89%EC%85%98-%EC%A0%81%EC%9A%A9)
@@ -64,9 +66,7 @@
 
 ## 스터디
 - [NginX는 무엇인고?](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NginX%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B3%A0%3F)
-- [NestJS에서 unit test를 해보자!](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NestJS%EC%97%90%EC%84%9C-unit-test%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90!)
 - [useMemo vs. useCallback vs. React.memo](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/useMemo-vs.-useCallback-vs.-React.memo)
 - [mongodb memory server 를 이용한 단위 테스트 시 mongoDB 의존성 제거](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/mongodb-memory-server-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-mongoDB-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A0%9C%EA%B1%B0)
 - [Front-End 테스트란?](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/Front-End-Test%EB%9E%80%3F)
-- [NestJS. SuperTest 를 이용한 통합 테스트 코드 작성](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/Nestjs.-SuperTest-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1)
 - [Semantic하게 HTML 작성하기](https://chichoon.tistory.com/772)
