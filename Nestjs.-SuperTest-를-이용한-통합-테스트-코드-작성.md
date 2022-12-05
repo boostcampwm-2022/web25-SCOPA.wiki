@@ -110,7 +110,19 @@ export class UserModule {}
 
 이제 SuperTest 를 이용한 통합 테스트 준비가 끝났습니다.
 
-하지만, 저희 프로젝트에서 원하는 테스트를 하기 위해서는 session 에 저장된 정보를 판단하는 로직이 많기 때문에 session 을 사용할 수 있어야 합니다.
+하지만 추가로 해결해야 하는 문제가 있었습니다. 저희는 세션을 통한 인증을 하고 있습니다. 그렇기 때문에 세션에 로그인 정보가 없다면 해당 API를 테스트할 수가 없었습니다.
+
+이를 해결하고자 기존 express에서 세션을 설정해주는 방식을 적용했습니다.
+```typescript
+  app.use((req, res, next) => {
+    req.session = {
+      userId: CREATE_USER.STUB1._id.toString(),
+    };
+    next();
+  });
+  await app.init();
+```
+해당 코드를 통해 api 요청 전에 미리 세션에 원하는 값을 넣어서 정상적인 테스트를 수행할 수 있었습니다.
 
 # Reference
 - [Nest.js 공식 문서 Testing 파트](https://docs.nestjs.com/fundamentals/testing)
