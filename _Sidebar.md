@@ -20,7 +20,7 @@
 - [React Memoization 적절하게 사용하기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/React-Memoization-%EC%A0%81%EC%A0%88%ED%95%98%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [(PC 브라우저용) 메인화면 반응형 레이아웃 적용하기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/(PC-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9A%A9)-%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-%EB%B0%98%EC%9D%91%ED%98%95-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [Front-End 성능 높이기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/Front-End-%EC%84%B1%EB%8A%A5-%EB%86%92%EC%9D%B4%EA%B8%B0)
-- [Custom Status Code를 적용해보자](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NestJS%EC%97%90%EC%84%9C-%EC%98%88%EC%99%B8%EC%97%90-custom-status-code%EB%A5%BC-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90)
+- [Custom Status Code를 적용해보자](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/NestJS-%EC%98%88%EC%99%B8%EC%97%90-custom-status-code%EB%A5%BC-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90)
 
 ## 스프린트 계획
 - 1️⃣ [1주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
