@@ -19,6 +19,7 @@
 - [로그인 유지](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9C%A0%EC%A7%80)
 - [시맨틱한 HTML 태그로 페이지 구성하기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EC%8B%9C%EB%A7%A8%ED%8B%B1%ED%95%9C-HTML-%ED%83%9C%EA%B7%B8%EB%A1%9C-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 - [각 페이지별 접근 권한에 따른 리디렉션 적용](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EA%B0%81-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%A6%AC%EB%94%94%EB%A0%89%EC%85%98-%EC%A0%81%EC%9A%A9)
+- [클라이언트에서 SSE 수신받기 (Feat. 쪽지)](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90%EC%84%9C-Server-Sent-Event-%EC%88%98%EC%8B%A0%EB%B0%9B%EA%B8%B0-(Feat.-%EC%AA%BD%EC%A7%80-%EC%95%8C%EB%A6%BC))
 - [React Memoization 적절하게 사용하기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/React-Memoization-%EC%A0%81%EC%A0%88%ED%95%98%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [(PC 브라우저용) 메인화면 반응형 레이아웃 적용하기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/(PC-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9A%A9)-%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-%EB%B0%98%EC%9D%91%ED%98%95-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [Front-End 성능 높이기](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/Front-End-%EC%84%B1%EB%8A%A5-%EB%86%92%EC%9D%B4%EA%B8%B0)
