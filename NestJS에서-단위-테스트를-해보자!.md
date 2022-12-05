@@ -58,9 +58,10 @@ describe('UserService', () => {
 }
 ```
 - UserRepository를 주입 받아 findAll()을 작성한 후 해당 테스트를 실행해보면 실패가 발생합니다. 그 이유는 UserService는 UserRepository를 주입 받아 사용하고 있는데, 주입을 해주지 않았기 때문입니다.
-- UserRepository 주입을 mock과 spy 두 가지 방식으로 테스트를 해봅시다.
-## mock 방식
+- 테스트 방식 중에 mock과 spy가 있는데, 두 가지를 적용해보겠습니다.
+## mock
 - 먼저 주입할 repository 객체를 만듭니다.
+- 이런 가짜 객체를 mock 객체라고 합니다.
 ```typescript
 const mockUserRepository = {
   findAll: jest.fn(),
@@ -158,8 +159,9 @@ describe('UserService', () => {
 });
 
 ```
-## spy 방식
+## spy
 - 기존 코드에 spy를 추가해보겠습니다.
+- spy는 어떤 메소드를 감시하는 기능입니다. spy를 적용하여 해당 메소드가 얼마나 호출 되었는 지, 어떤 값이 전달되었는 지를 확인할 수 있습니다.
 ```typescript
   it('spy를 적용한 mock repository', () => {
     const users = [userStub];
