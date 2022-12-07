@@ -30,8 +30,7 @@
 **[버튼 이름 설정]**
 #### 왜 버튼에 이름이 필요한가?
 - Screen reader(컴퓨터의 화면 낭독 소프트웨어)를 위해서이다.
-- Screen reader 사용자들은 접근가능한 이름이 없는 `role="link"`
-, `role="button"`, `role="menuitem"` 요소의 목적을 구분할 수 없다.
+- Screen reader 사용자들은 접근가능한 이름이 없는 `role="link"`, `role="button"`, `role="menuitem"` 요소의 목적을 구분할 수 없다.
 - 버튼에는 화면 판독기 사용자를 위한 대상, 목적, 기능 또는 작업을 명확하게 설명하는 식별 가능한 텍스트가 필요하다.
 
 #### 개선방향
