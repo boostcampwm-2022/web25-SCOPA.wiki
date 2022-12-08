@@ -30,6 +30,8 @@
 
 ![image](https://user-images.githubusercontent.com/58356151/206155994-3c80f01d-7c7a-444c-857a-593a6a0f5596.png)
 
+![image](https://user-images.githubusercontent.com/58356151/206349732-3cf902eb-d237-46e8-a880-e32d7ba4ced2.png)
+
 - 성능패널
 
 ![image](https://user-images.githubusercontent.com/58356151/206156071-43bfbd26-ba95-4989-86b8-688db9016949.png)
