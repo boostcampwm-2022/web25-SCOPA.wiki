@@ -80,6 +80,7 @@
 - [참고자료](https://dequeuniversity.com/rules/axe/4.4/button-name?utm_source=lighthouse&utm_medium=devtools)
 
 ## 개선결과
+[검사결과](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EA%B0%9C%EC%84%A0-%ED%9B%84-Lighthouse-%EA%B2%80%EC%82%AC%EA%B2%B0%EA%B3%BC) <br>
 
 [로고이미지 width, height 지정 필요] <br>
 약간의 성능개선 효과가 있었음 <br>
