@@ -80,7 +80,10 @@
 - [참고자료](https://dequeuniversity.com/rules/axe/4.4/button-name?utm_source=lighthouse&utm_medium=devtools)
 
 ## 개선결과
-[**로고이미지 width, height 지정 필요]**
+[**로고이미지 width, height 지정 필요]** <br>
+![image](https://user-images.githubusercontent.com/58356151/206375505-26195377-4f41-41ff-b760-b774bc0b1dc9.png)
+
+
 [**메인화면에서 비중이 큰 script 요소 비용 절감 필요]**
 - 서비스 특성 상 코드로 개인을 어필하는 것이기 때문에 같은 코드는 거의 없을 것으로 사료됨 
 - 오히려 Memoization 기능의 경우 종속성 비교나 메모 기능 자체에서 오는 성능저하가 있을 수 있을 것으로 판단되어 도입하지 않기로 최종 결정하였다.
