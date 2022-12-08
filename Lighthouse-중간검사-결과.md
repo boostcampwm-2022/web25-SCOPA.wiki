@@ -70,7 +70,7 @@
 
 ### Lighthouse 결과
 
-![image](https://user-images.githubusercontent.com/58356151/206156489-28aaf627-95a6-4f04-aff7-8687ea39c629.png)
+![image](https://user-images.githubusercontent.com/58356151/206377401-d0e6c84a-8959-4504-9e7f-26657c53a26f.png)
 
 ### 접근성
 
