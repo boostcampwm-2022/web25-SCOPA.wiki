@@ -262,4 +262,7 @@ export const DetailPage = ({ isMine = false }: Props) => {
 ![Dec-10-2022 15-54-48](https://user-images.githubusercontent.com/37893979/206836416-e7c2fcd9-a501-4a48-bb3f-6ab026e5e7a0.gif)
 
 - 존재하지 않는 유저 ID를 입력해서 fetch 도중 예외가 발생했기 때문에, 기존의 프로필 페이지 컴포넌트 대신 ‘오류’ 라는 글자가 렌더링되는 것을 확인할 수 있다
+
+![Dec-10-2022 16-10-09](https://user-images.githubusercontent.com/37893979/206837450-a0f319df-24e4-4441-873c-7488bae62e50.gif)
+
 - 실제 구현물에서는 컴포넌트 렌더링 대신, `alert`를 통한 에러 메시지 출력 및 `useNavigate`로 메인 화면 리디렉션을 시켜주었다
