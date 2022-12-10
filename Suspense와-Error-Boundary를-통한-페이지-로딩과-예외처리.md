@@ -69,9 +69,9 @@ export const DetailPage = ({ isMine = false }: Props) => {
 
 ## Suspense
 
-[[Suspense for Data Fetching (Experimental) - React](https://17.reactjs.org/docs/concurrent-mode-suspense.html)](https://17.reactjs.org/docs/concurrent-mode-suspense.html)
+[Suspense for Data Fetching (Experimental) - React](https://17.reactjs.org/docs/concurrent-mode-suspense.html)
 
-[[React Top-Level API - React](https://reactjs.org/docs/react-api.html#reactsuspense)](https://reactjs.org/docs/react-api.html#reactsuspense)
+[React Top-Level API - React](https://reactjs.org/docs/react-api.html#reactsuspense)
 
 - 리액트에서 공식적으로 지원하는 API로, 리액트 17에서는 시범적인 기능이었지만 18에서 정식 도입되었다
 - 18버전 공식 문서에서는 Lazy loading 컴포넌트에 대해서만 지원한다고 하지만, 17버전 공식 문서에서는 데이터와 컴포넌트 등 대부분의 것을 ‘기다릴’ 때 사용할 수 있다고 한다
@@ -208,7 +208,7 @@ export const DetailPage = ({ isMine = false }: Props) => {
 
 ### Error Boundary 라이브러리
 
-[[react-error-boundary](https://www.npmjs.com/package/react-error-boundary)](https://www.npmjs.com/package/react-error-boundary)
+[react-error-boundary](https://www.npmjs.com/package/react-error-boundary)
 
 ```tsx
 npm i react-error-boundary
