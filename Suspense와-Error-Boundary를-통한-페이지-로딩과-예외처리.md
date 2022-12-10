@@ -198,7 +198,7 @@ export const DetailPage = ({ isMine = false }: Props) => {
 
 ### ErrorBoundary란?
 
-[[Error Boundaries - React](https://reactjs.org/docs/error-boundaries.html)](https://reactjs.org/docs/error-boundaries.html)
+[Error Boundaries - React](https://reactjs.org/docs/error-boundaries.html)
 
 - React 16에서 도입된 API로, 하위 컴포넌트 (자식 컴포넌트) 트리 내에서 발생한 예외를 `catch`하는 기능이다
     - 예외가 발생했을 경우 다른 컴포넌트 (fallback) 를 렌더링하거나, 어떠한 동작을 취하도록 설정할 수 있다
