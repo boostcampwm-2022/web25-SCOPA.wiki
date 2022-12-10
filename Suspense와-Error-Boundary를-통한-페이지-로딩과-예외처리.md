@@ -266,3 +266,4 @@ export const DetailPage = ({ isMine = false }: Props) => {
 ![Dec-10-2022 16-10-09](https://user-images.githubusercontent.com/37893979/206837450-a0f319df-24e4-4441-873c-7488bae62e50.gif)
 
 - 실제 구현물에서는 컴포넌트 렌더링 대신, `alert`를 통한 에러 메시지 출력 및 `useNavigate`로 메인 화면 리디렉션을 시켜주었다
+- 사용자가 오류를 인지할 수 있고, 메인 화면으로 리디렉션시켜 줌으로써 사용자에게 정상적인 동작을 유도할 수 있다
