@@ -75,7 +75,7 @@ export const DetailPage = ({ isMine = false }: Props) => {
 
 - 리액트에서 공식적으로 지원하는 API로, 리액트 17에서는 시범적인 기능이었지만 18에서 정식 도입되었다
 - 18버전 공식 문서에서는 Lazy loading 컴포넌트에 대해서만 지원한다고 하지만, 17버전 공식 문서에서는 데이터와 컴포넌트 등 대부분의 것을 ‘기다릴’ 때 사용할 수 있다고 한다
-    - Lazy Loading은 lazy() 메서드를 사용해서 구현할 수 있으며, 컴포넌트가
+    - Lazy Loading은 lazy() 메서드를 사용해서 구현할 수 있다
 - Suspense를 통한 데이터 렌더링 방식을 Render-as-you-fetch (렌더링과 동시에 fetch) 라고 부른다
     - **fetch-on-render**는 렌더링이 먼저 시작된 뒤 fetch되므로, 불러와야 하는 데이터가 많을 경우 컴포넌트가 순차적으로 그려지기 때문에 미관상 좋지 않다 (Waterfall 현상)
     - **fetch-then-render**는 불러와야 하는 데이터가 여러 종류일 경우 `Promise.all`을 이용하지 않는 이상 모든 불러오기를 차례로 진행하기 때문에 컴포넌트 렌더링이 매우 늦어진다
