@@ -54,18 +54,6 @@ https://www.scopa.ga/
 |                                                               **Front-End**                                                               |                                                               **Back-End**                                                                |                                                               **Front-End**                                                               |                                                               **Back-End**                                                                |
 |                                               Git. [@HSeo-git](https://github.com/HSeo-git)                                               |                                               Git. [@Min-h-96](https://github.com/Min-h-96)                                               |                                               Git. [@chichoon](https://github.com/chichoon)                                               |                                            Git. [@dohyeon-han](https://github.com/dohyeon-han)                                            |
 
-# ✏️ 기술 스택
-
-<p align="center">
-  <img width="719" alt="image" src="https://user-images.githubusercontent.com/58356151/207499097-809ebe9a-8606-4aaa-9dc7-25b070d1b54a.png" width=90%>
-</p>
-
-# 🏗️ 프로젝트 구조
-
-<p align="center">
-  <img width="711" alt="image" src="https://user-images.githubusercontent.com/63232876/207526241-82a4e3ca-7f84-4d2a-854a-e430ac117d78.png" width=70%>
-</p>
-
 # 📝 프로젝트 관련 문서
 
 - [제품 기획서](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/%EC%A0%9C%ED%92%88-%EA%B8%B0%ED%9A%8D%EC%84%9C)
