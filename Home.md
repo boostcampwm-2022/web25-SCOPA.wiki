@@ -1,5 +1,3 @@
-# ℹ️ 프로젝트 개요
-
 <p align="center">
   <img width="688" alt="image" src="https://user-images.githubusercontent.com/58356151/207500952-e5f328ee-14b7-45d6-819c-6133d5172041.png">
 </p>
