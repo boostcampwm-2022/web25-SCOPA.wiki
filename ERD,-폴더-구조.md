@@ -2,32 +2,19 @@
 ![image](https://user-images.githubusercontent.com/63232876/207503309-85e055d0-feab-45e7-a1b6-42f5ab4e7f7a.png)
 
 # 폴더 구조
-client/
-
-┣ public/
-
-┃ ┗ favicons/
-
-┣ src/
-
+client/  
+┣ public/  
+┃ ┗ favicons/  
+┣ src/  
 ┃ ┣ assets/
-
 ┃ ┃ ┗ svgs/
-
 ┃ ┣ common/
-
 ┃ ┃ ┣ CodeBox/
-
 ┃ ┃ ┣ CommonLayout/
-
 ┃ ┃ ┗ DropdownInput/
-
 ┃ ┣ hooks/
-
 ┃ ┣ pages/
-
 ┃ ┃ ┣ DetailPage/
-
 ┃ ┃ ┃ ┣ EditModeContainer/
 ┃ ┃ ┃ ┗ ViewModeContainer/
 ┃ ┃ ┣ LoginPage/
