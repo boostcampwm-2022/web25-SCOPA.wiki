@@ -3,18 +3,31 @@
 
 # 폴더 구조
 client/
+
 ┣ public/
+
 ┃ ┗ favicons/
+
 ┣ src/
+
 ┃ ┣ assets/
+
 ┃ ┃ ┗ svgs/
+
 ┃ ┣ common/
+
 ┃ ┃ ┣ CodeBox/
+
 ┃ ┃ ┣ CommonLayout/
+
 ┃ ┃ ┗ DropdownInput/
+
 ┃ ┣ hooks/
+
 ┃ ┣ pages/
+
 ┃ ┃ ┣ DetailPage/
+
 ┃ ┃ ┃ ┣ EditModeContainer/
 ┃ ┃ ┃ ┗ ViewModeContainer/
 ┃ ┃ ┣ LoginPage/
