@@ -59,10 +59,10 @@ server/
 ┣ .eslintrc.js  
 ┣ .gitignore  
 ┣ .prettierrc  
-┣ ecosystem.config.js  
-┣ nest-cli.json  
-┣ package-lock.json  
-┣ package.json
-┣ README.md
-┣ tsconfig.build.json
-┗ tsconfig.json
+┣ ecosystem.config.js   
+┣ nest-cli.json    
+┣ package-lock.json    
+┣ package.json  
+┣ README.md  
+┣ tsconfig.build.json  
+┗ tsconfig.json  
