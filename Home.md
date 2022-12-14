@@ -13,6 +13,7 @@
 https://www.scopa.ga/
 
 # 🎥 시연영상
+https://user-images.githubusercontent.com/58356151/207597233-271aa1d6-26e9-433b-a30f-6453aaaf08d4.mp4
 
 # 🎞️ 주요기능
 
