@@ -8,10 +8,6 @@
 
 간단한 **코드가 포함된 프로필**로 나와 스타일이 꼭 맞는 파트너를 찾아봐요!
 
-# 🙌 배포주소
-
-https://www.scopa.ga/
-
 # 🎥 시연영상
 [Youtube](https://www.youtube.com/watch?v=_zRm51TPX-4&t=9s)
 
